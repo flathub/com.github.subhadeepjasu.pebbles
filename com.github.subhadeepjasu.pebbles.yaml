@@ -44,8 +44,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/SubhadeepJasu/pebbles.git
-        tag: v3.1.0
-        commit: fa96de8b2a1cdccd7d1c3ffdf60658c20ea7acb9
+        tag: v3.1.1
+        commit: d7e503efc74c762d6e494f4e0b110246c4a11795
         x-checker-data:
           is-main-source: true
           type: git
